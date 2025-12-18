@@ -15,6 +15,7 @@ import 'dang_nhap.dart';
 import 'HuynhGiaThanhProfile.dart';
 import 'new_list_page.dart';
 import 'myhomepage.dart';
+import 'BmiCalculatorScreen.dart';
 
 // --- MODEL CHO MENU ITEM ---
 class AppPage {
@@ -60,6 +61,7 @@ class _HuynhGiaThanhMainState extends State<HuynhGiaThanhMain> {
     AppPage('Form Đăng Nhập', Login(), Icons.login),
     AppPage('Layout', const GuideToLayout(), Icons.layers),
     AppPage('Hello World', const Myhelloworld(), Icons.waving_hand),
+    AppPage('Tính BMI', const BmiCalculatorScreen(), Icons.calculate),
   ];
 
   void _selectPage(int index) {
